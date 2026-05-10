@@ -1,0 +1,9 @@
+torch
+cdsapi
+yfinance
+cvxpy
+streamlit
+pandas
+numpy
+plotly
+matplotlib
